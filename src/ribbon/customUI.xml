@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='utf-8'?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="SciLoad">
+  <commands>
+    <command idMso="Paste" onAction="SciPasteFiles" />
+  </commands>
+  <ribbon>
+    <tabs>
+      <tab id="sci_mainTab" label="SlideSCI">
+        <group id="sci_pictureSourcesGroup" label="图片来源">
+          <button id="sci_insertPicturesWithSourceButton" label="插入图片" tag="insertPicturesWithSourceButton" screentip="插入图片" imageMso="PictureInsertFromFile" onAction="SciAction" />
+          <button id="sci_openPictureSourceLocationButton" label="打开原图" tag="openPictureSourceLocationButton" screentip="在Finder中定位原图" imageMso="FileOpen" onAction="SciAction" />
+        </group>
+        <group id="sci_arrangeGroup" label="图片一键排列">
+          <button id="sci_imgAutoAlign" label="图片排列" tag="imgAutoAlign" size="large" image="sciIcon_imgAutoAlign" onAction="SciAction" />
+          <dropDown id="sci_imgAutoAlignSortTypeDropDown" label="排序" tag="imgAutoAlignSortTypeDropDown" screentip="排序方式" getSelectedItemIndex="SciGetIndex" onAction="SciChoose" sizeString="根据位置排序">
+            <item id="sci_ribbonDropDownItemImpl1" label="根据位置排序" />
+            <item id="sci_ribbonDropDownItemImpl2" label="根据多选顺序排序" />
+          </dropDown>
+          <dropDown id="sci_imgAutoAlignAlignTypeDropDown" label="排列" tag="imgAutoAlignAlignTypeDropDown" screentip="排列方式" getSelectedItemIndex="SciGetIndex" onAction="SciChoose" sizeString="统一宽度瀑布流">
+            <item id="sci_ribbonDropDownItemImpl3" label="列最大宽度占位排列" />
+            <item id="sci_ribbonDropDownItemImpl4" label="统一高度排列" />
+            <item id="sci_ribbonDropDownItemImpl5" label="统一宽度瀑布流" />
+          </dropDown>
+          <checkBox id="sci_excludeTextcheckBox" label="排除文框、形状" tag="excludeTextcheckBox" screentip="排除文本框和形状" getPressed="SciPressed" onAction="SciToggle" />
+          <box id="sci_arrangeSpacingBox" boxStyle="horizontal">
+            <box id="sci_imgAutoAlign_colNum_row" boxStyle="horizontal">
+              <labelControl id="sci_imgAutoAlign_colNum_label" label="列数量" />
+              <comboBox id="sci_imgAutoAlign_colNum" label="列数量" tag="imgAutoAlign_colNum" getText="SciGetText" onChange="SciChange" sizeString="00" showLabel="false">
+                <item id="sci_imgAutoAlign_colNum_v0" label="1" />
+                <item id="sci_imgAutoAlign_colNum_v1" label="2" />
+                <item id="sci_imgAutoAlign_colNum_v2" label="3" />
+                <item id="sci_imgAutoAlign_colNum_v3" label="4" />
+                <item id="sci_imgAutoAlign_colNum_v4" label="5" />
+                <item id="sci_imgAutoAlign_colNum_v5" label="6" />
+                <item id="sci_imgAutoAlign_colNum_v6" label="7" />
+                <item id="sci_imgAutoAlign_colNum_v7" label="8" />
+                <item id="sci_imgAutoAlign_colNum_v8" label="9" />
+                <item id="sci_imgAutoAlign_colNum_v9" label="10" />
+                <item id="sci_imgAutoAlign_colNum_v10" label="11" />
+                <item id="sci_imgAutoAlign_colNum_v11" label="12" />
+                <item id="sci_imgAutoAlign_colNum_v12" label="13" />
+                <item id="sci_imgAutoAlign_colNum_v13" label="14" />
+                <item id="sci_imgAutoAlign_colNum_v14" label="15" />
+                <item id="sci_imgAutoAlign_colNum_v15" label="16" />
+                <item id="sci_imgAutoAlign_colNum_v16" label="17" />
+                <item id="sci_imgAutoAlign_colNum_v17" label="18" />
+                <item id="sci_imgAutoAlign_colNum_v18" label="19" />
+                <item id="sci_imgAutoAlign_colNum_v19" label="20" />
+              </comboBox>
+            </box>
+            <box id="sci_imgAutoAlign_colSpace_row" boxStyle="horizontal">
+              <labelControl id="sci_imgAutoAlign_colSpace_label" label="列间距" />
+              <comboBox id="sci_imgAutoAlign_colSpace" label="列间距" tag="imgAutoAlign_colSpace" getText="SciGetText" onChange="SciChange" sizeString="000" showLabel="false">
+                <item id="sci_imgAutoAlign_colSpace_v0" label="1" />
+                <item id="sci_imgAutoAlign_colSpace_v1" label="2" />
+                <item id="sci_imgAutoAlign_colSpace_v2" label="3" />
+                <item id="sci_imgAutoAlign_colSpace_v3" label="4" />
+                <item id="sci_imgAutoAlign_colSpace_v4" label="5" />
+                <item id="sci_imgAutoAlign_colSpace_v5" label="6" />
+                <item id="sci_imgAutoAlign_colSpace_v6" label="7" />
+                <item id="sci_imgAutoAlign_colSpace_v7" label="8" />
+                <item id="sci_imgAutoAlign_colSpace_v8" label="9" />
+                <item id="sci_imgAutoAlign_colSpace_v9" label="10" />
+                <item id="sci_imgAutoAlign_colSpace_v10" label="11" />
+                <item id="sci_imgAutoAlign_colSpace_v11" label="12" />
+                <item id="sci_imgAutoAlign_colSpace_v12" label="13" />
+                <item id="sci_imgAutoAlign_colSpace_v13" label="14" />
+                <item id="sci_imgAutoAlign_colSpace_v14" label="15" />
+                <item id="sci_imgAutoAlign_colSpace_v15" label="16" />
+                <item id="sci_imgAutoAlign_colSpace_v16" label="17" />
+                <item id="sci_imgAutoAlign_colSpace_v17" label="18" />
+                <item id="sci_imgAutoAlign_colSpace_v18" label="19" />
+                <item id="sci_imgAutoAlign_colSpace_v19" label="20" />
+                <item id="sci_imgAutoAlign_colSpace_v20" label="21" />
+                <item id="sci_imgAutoAlign_colSpace_v21" label="22" />
+                <item id="sci_imgAutoAlign_colSpace_v22" label="23" />
+                <item id="sci_imgAutoAlign_colSpace_v23" label="24" />
+                <item id="sci_imgAutoAlign_colSpace_v24" label="25" />
+                <item id="sci_imgAutoAlign_colSpace_v25" label="30" />
+                <item id="sci_imgAutoAlign_colSpace_v26" label="35" />
+                <item id="sci_imgAutoAlign_colSpace_v27" label="40" />
+                <item id="sci_imgAutoAlign_colSpace_v28" label="45" />
+                <item id="sci_imgAutoAlign_colSpace_v29" label="50" />
+                <item id="sci_imgAutoAlign_colSpace_v30" label="55" />
+                <item id="sci_imgAutoAlign_colSpace_v31" label="60" />
+                <item id="sci_imgAutoAlign_colSpace_v32" label="80" />
+              </comboBox>
+            </box>
+            <box id="sci_imgAutoAlign_rowSpace_row" boxStyle="horizontal">
+              <labelControl id="sci_imgAutoAlign_rowSpace_label" label="行间距" />
+              <comboBox id="sci_imgAutoAlign_rowSpace" label="行间距" tag="imgAutoAlign_rowSpace" screentip="行间距变动，会自动调整标题字号" getText="SciGetText" onChange="SciChange" sizeString="000" showLabel="false">
+                <item id="sci_imgAutoAlign_rowSpace_v0" label="1" />
+                <item id="sci_imgAutoAlign_rowSpace_v1" label="2" />
+                <item id="sci_imgAutoAlign_rowSpace_v2" label="3" />
+                <item id="sci_imgAutoAlign_rowSpace_v3" label="4" />
+                <item id="sci_imgAutoAlign_rowSpace_v4" label="5" />
+                <item id="sci_imgAutoAlign_rowSpace_v5" label="6" />
+                <item id="sci_imgAutoAlign_rowSpace_v6" label="7" />
+                <item id="sci_imgAutoAlign_rowSpace_v7" label="8" />
+                <item id="sci_imgAutoAlign_rowSpace_v8" label="9" />
+                <item id="sci_imgAutoAlign_rowSpace_v9" label="10" />
+                <item id="sci_imgAutoAlign_rowSpace_v10" label="11" />
+                <item id="sci_imgAutoAlign_rowSpace_v11" label="12" />
+                <item id="sci_imgAutoAlign_rowSpace_v12" label="13" />
+                <item id="sci_imgAutoAlign_rowSpace_v13" label="14" />
+                <item id="sci_imgAutoAlign_rowSpace_v14" label="15" />
+                <item id="sci_imgAutoAlign_rowSpace_v15" label="16" />
+                <item id="sci_imgAutoAlign_rowSpace_v16" label="17(≈08字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v17" label="18(≈09字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v18" label="20(≈10字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v19" label="22(≈12字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v20" label="25(≈14字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v21" label="27(≈16字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v22" label="29(≈18字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v23" label="32(≈20字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v24" label="34(≈22字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v25" label="37(≈24字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v26" label="39(≈26字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v27" label="41(≈28字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v28" label="44(≈30字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v29" label="51(≈35字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v30" label="56(≈40字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v31" label="68(≈50字框高)" />
+                <item id="sci_imgAutoAlign_rowSpace_v32" label="80(≈60字框高)" />
+              </comboBox>
+            </box>
+          </box>
+          <box id="sci_arrangeSizeBox" boxStyle="horizontal">
+            <box id="sci_imgWidthEditBpx_row" boxStyle="horizontal">
+              <labelControl id="sci_imgWidthEditBpx_label" label="图宽(cm)" />
+              <comboBox id="sci_imgWidthEditBpx" label="图宽(cm)" tag="imgWidthEditBpx" screentip="统一设置图片宽度cm" getText="SciGetText" onChange="SciChange" sizeString="000.00" showLabel="false">
+                <item id="sci_imgWidthEditBpx_v0" label="0" />
+                <item id="sci_imgWidthEditBpx_v1" label="0.5" />
+                <item id="sci_imgWidthEditBpx_v2" label="1" />
+                <item id="sci_imgWidthEditBpx_v3" label="2" />
+                <item id="sci_imgWidthEditBpx_v4" label="3" />
+                <item id="sci_imgWidthEditBpx_v5" label="4" />
+                <item id="sci_imgWidthEditBpx_v6" label="5" />
+                <item id="sci_imgWidthEditBpx_v7" label="6" />
+                <item id="sci_imgWidthEditBpx_v8" label="7" />
+                <item id="sci_imgWidthEditBpx_v9" label="8" />
+                <item id="sci_imgWidthEditBpx_v10" label="9" />
+                <item id="sci_imgWidthEditBpx_v11" label="10" />
+                <item id="sci_imgWidthEditBpx_v12" label="12" />
+                <item id="sci_imgWidthEditBpx_v13" label="15" />
+                <item id="sci_imgWidthEditBpx_v14" label="20" />
+                <item id="sci_imgWidthEditBpx_v15" label="25" />
+                <item id="sci_imgWidthEditBpx_v16" label="30" />
+                <item id="sci_imgWidthEditBpx_v17" label="35" />
+                <item id="sci_imgWidthEditBpx_v18" label="40" />
+                <item id="sci_imgWidthEditBpx_v19" label="45" />
+                <item id="sci_imgWidthEditBpx_v20" label="50" />
+                <item id="sci_imgWidthEditBpx_v21" label="60" />
+                <item id="sci_imgWidthEditBpx_v22" label="70" />
+                <item id="sci_imgWidthEditBpx_v23" label="80" />
+                <item id="sci_imgWidthEditBpx_v24" label="100" />
+                <item id="sci_imgWidthEditBpx_v25" label="120" />
+                <item id="sci_imgWidthEditBpx_v26" label="150" />
+                <item id="sci_imgWidthEditBpx_v27" label="200" />
+              </comboBox>
+            </box>
+            <box id="sci_imgHeightEditBox_row" boxStyle="horizontal">
+              <labelControl id="sci_imgHeightEditBox_label" label="图高(cm)" />
+              <comboBox id="sci_imgHeightEditBox" label="图高(cm)" tag="imgHeightEditBox" screentip="统一设置图片高度cm" getText="SciGetText" onChange="SciChange" sizeString="000.00" showLabel="false">
+                <item id="sci_imgHeightEditBox_v0" label="0" />
+                <item id="sci_imgHeightEditBox_v1" label="0.5" />
+                <item id="sci_imgHeightEditBox_v2" label="1" />
+                <item id="sci_imgHeightEditBox_v3" label="2" />
+                <item id="sci_imgHeightEditBox_v4" label="3" />
+                <item id="sci_imgHeightEditBox_v5" label="4" />
+                <item id="sci_imgHeightEditBox_v6" label="5" />
+                <item id="sci_imgHeightEditBox_v7" label="6" />
+                <item id="sci_imgHeightEditBox_v8" label="7" />
+                <item id="sci_imgHeightEditBox_v9" label="8" />
+                <item id="sci_imgHeightEditBox_v10" label="9" />
+                <item id="sci_imgHeightEditBox_v11" label="10" />
+                <item id="sci_imgHeightEditBox_v12" label="12" />
+                <item id="sci_imgHeightEditBox_v13" label="15" />
+                <item id="sci_imgHeightEditBox_v14" label="20" />
+                <item id="sci_imgHeightEditBox_v15" label="25" />
+                <item id="sci_imgHeightEditBox_v16" label="30" />
+                <item id="sci_imgHeightEditBox_v17" label="35" />
+                <item id="sci_imgHeightEditBox_v18" label="40" />
+                <item id="sci_imgHeightEditBox_v19" label="45" />
+                <item id="sci_imgHeightEditBox_v20" label="50" />
+                <item id="sci_imgHeightEditBox_v21" label="60" />
+                <item id="sci_imgHeightEditBox_v22" label="70" />
+                <item id="sci_imgHeightEditBox_v23" label="80" />
+                <item id="sci_imgHeightEditBox_v24" label="100" />
+                <item id="sci_imgHeightEditBox_v25" label="120" />
+                <item id="sci_imgHeightEditBox_v26" label="150" />
+                <item id="sci_imgHeightEditBox_v27" label="200" />
+              </comboBox>
+            </box>
+          </box>
+        </group>
+        <group id="sci_titleGroup" label="添加图片标题">
+          <button id="sci_AddTitleButton" label="图片下标题" tag="AddTitleButton" size="large" image="sciIcon_AddTitleButton" onAction="SciAction" />
+          <button id="sci_addTopTitle" label="图片上标题" tag="addTopTitle" size="large" image="sciIcon_addTopTitle" onAction="SciAction" />
+          <button id="sci_titleSettingsButton" label="设置" tag="titleSettingsButton" screentip="图片标题设置" imageMso="ControlProperties" onAction="SciAction" />
+        </group>
+        <group id="sci_imageChannelsGroup" label="图片处理">
+          <button id="sci_pseudoColorButton" label="伪彩" tag="pseudoColorButton" screentip="设置一张或多张图片的伪彩" image="sciIcon_pseudoColorButton" onAction="SciAction" />
+          <button id="sci_mergeChannelsButton" label="合并通道" tag="mergeChannelsButton" screentip="合并 2–7 张已上伪彩的图片" imageMso="ObjectsGroup" onAction="SciAction" />
+          <button id="sci_scaleBarButton" label="比例尺" tag="scaleBarButton" screentip="添加或编辑图片比例尺" image="sciIcon_scaleBarButton" onAction="SciAction" />
+          <button id="sci_createZoomImageButton" label="制作放大图" tag="createZoomImageButton" screentip="选择一张或多张原图，添加放大图或编辑已有放大图" size="large" image="sciIcon_createZoomImageButton" onAction="SciAction" />
+        </group>
+        <group id="sci_labelGroup" label="添加子图标签">
+          <button id="sci_addLabelsButton" label="添加标签" tag="addLabelsButton" size="large" image="sciIcon_addLabelsButton" onAction="SciAction" />
+          <button id="sci_updateLabelsButton" label="更新标签" tag="updateLabelsButton" size="large" image="sciIcon_updateLabelsButton" onAction="SciAction" />
+          <button id="sci_labelSettingsButton" label="设置" tag="labelSettingsButton" screentip="图片标签设置" imageMso="ControlProperties" onAction="SciAction" />
+          <box id="sci_labelIndexSpinnerBox" boxStyle="horizontal">
+            <editBox id="sci_labelIndex" label="编号" tag="labelIndex" getText="SciGetText" onChange="SciChange" sizeString="00000" />
+            <button id="sci_labelIndexDecreaseButton" label="−" tag="labelIndexDecreaseButton" screentip="编号减 1（最小为 1）" onAction="SciAction" />
+            <button id="sci_labelIndexIncreaseButton" label="+" tag="labelIndexIncreaseButton" screentip="编号加 1" onAction="SciAction" />
+          </box>
+          <checkBox id="sci_labelIndexUpdatecheckBox" label="编号自动更新" tag="labelIndexUpdatecheckBox" getPressed="SciPressed" onAction="SciToggle" />
+        </group>
+        <group id="sci_alignGroup" label="排列增强">
+          <button id="sci_alignLeft" label="左对齐" tag="alignLeft" screentip="以第一个选中的对象为基准左对齐" imageMso="ObjectsAlignLeftSmart" onAction="SciAction" />
+          <button id="sci_alignHorizontalCenter" label="水平居中" tag="alignHorizontalCenter" screentip="以第一个选中的对象为基准水平居中" imageMso="ObjectsAlignCenterHorizontal" onAction="SciAction" />
+          <button id="sci_alignRight" label="右对齐" tag="alignRight" screentip="以第一个选中的对象为基准右对齐" imageMso="ObjectsAlignRightSmart" onAction="SciAction" />
+          <button id="sci_alignTop" label="顶端对齐" tag="alignTop" screentip="以第一个选中的对象为基准顶端对齐" imageMso="ObjectsAlignTopSmart" onAction="SciAction" />
+          <button id="sci_alignVerticalCenter" label="垂直居中" tag="alignVerticalCenter" screentip="以第一个选中的对象为基准垂直居中" imageMso="ObjectsAlignMiddleVertical" onAction="SciAction" />
+          <button id="sci_alignBottom" label="底端对齐" tag="alignBottom" screentip="以第一个选中的对象为基准底端对齐" imageMso="ObjectsAlignBottomSmart" onAction="SciAction" />
+          <button id="sci_setSpacingButton" label="设置间距" tag="setSpacingButton" screentip="以第一个选中的对象为基准设置间距" imageMso="AlignDistributeHorizontally" onAction="SciAction" />
+        </group>
+        <group id="sci_exportGroup" label="导出">
+          <button id="sci_exportImageButton" label="导出页面" tag="exportImageButton" screentip="将选中的图片导出为文件" image="sciIcon_exportImageButton" onAction="SciAction" />
+          <button id="sci_exportOriginal" label="导出原图" tag="exportOriginal" onAction="SciAction" />
+          <button id="sci_copyOriginal" label="复制大图" tag="copyOriginal" onAction="SciAction" />
+        </group>
+        <group id="sci_otherGroup" label="其他">
+          <button id="sci_btnAISidebar" label="AI 助手" tag="btnAISidebar" screentip="与 AI 助手交流，支持执行 PowerPoint 自动化操作" size="large" image="sciIcon_btnAISidebar" onAction="SciAction" />
+          <button id="sci_btnShapeLibrary" label="素材库" tag="btnShapeLibrary" screentip="打开PPT素材库，支持保存、预览和便捷插入形状" size="large" image="sciIcon_btnShapeLibrary" onAction="SciAction" />
+          <button id="sci_scaleTogether" label="图文同缩" tag="scaleTogether" screentip="组合后，调整组合形状，文字也会同步缩放" image="sciIcon_scaleTogether" onAction="SciAction" />
+          <button id="sci_selectAllTextBoxesButton" label="全选文本框" tag="selectAllTextBoxesButton" screentip="全选当前幻灯片上的所有文本框" imageMso="TextBoxInsert" onAction="SciAction" />
+        </group>
+      </tab>
+      <tab id="sci_formatTab" label="SlideSCI(2)">
+        <group id="sci_formatGroup" label="复制格式">
+          <splitButton id="sci_copyShapeStyle">
+            <button id="sci_main_copyShapeStyle" label="复制形状格式" tag="copyShapeStyle" onAction="SciAction" imageMso="ShapeFillColor" screentip="复制形状格式" />
+            <menu id="sci_menu_copyShapeStyle">
+              <button id="sci_copyShapeStyleAll" label="全部" tag="copyShapeStyleAll" onAction="SciAction" />
+              <button id="sci_copyShapeStyleFill" label="形状填充" tag="copyShapeStyleFill" onAction="SciAction" />
+              <button id="sci_copyShapeStyleLine" label="形状轮廓" tag="copyShapeStyleLine" onAction="SciAction" />
+            </menu>
+          </splitButton>
+          <button id="sci_pasteShapeStyle" label="粘贴形状格式" tag="pasteShapeStyle" screentip="粘贴形状格式" imageMso="ShapeFillColor" onAction="SciAction" />
+          <separator id="sci_separator6" />
+          <splitButton id="sci_copyTextStyle">
+            <button id="sci_main_copyTextStyle" label="复制文字格式" tag="copyTextStyle" onAction="SciAction" imageMso="FontProperties" screentip="复制文字格式" />
+            <menu id="sci_menu_copyTextStyle">
+              <button id="sci_copyTextStyleAll" label="全部" tag="copyTextStyleAll" onAction="SciAction" />
+              <button id="sci_copyTextStyleName" label="文字字体" tag="copyTextStyleName" onAction="SciAction" />
+              <button id="sci_copyTextStyleColor" label="文字颜色" tag="copyTextStyleColor" onAction="SciAction" />
+              <button id="sci_copyTextStyleSize" label="文字大小" tag="copyTextStyleSize" onAction="SciAction" />
+              <button id="sci_copyTextStyleEffect" label="文字效果" tag="copyTextStyleEffect" onAction="SciAction" />
+            </menu>
+          </splitButton>
+          <button id="sci_pasteTextStyle" label="粘贴文字格式" tag="pasteTextStyle" screentip="粘贴文字格式" imageMso="FontProperties" onAction="SciAction" />
+          <separator id="sci_separatorGroup" />
+          <button id="sci_copyGroupStyle" label="复制组格式" tag="copyGroupStyle" screentip="复制组格式" imageMso="ObjectsGroup" onAction="SciAction" />
+          <button id="sci_pasteGroupStyle" label="粘贴组格式" tag="pasteGroupStyle" screentip="粘贴组格式" imageMso="ObjectsGroup" onAction="SciAction" />
+          <separator id="sci_separator1" />
+          <splitButton id="sci_copyPosition">
+            <button id="sci_main_copyPosition" label="复制位置" tag="copyPosition" onAction="SciAction" image="sciIcon_copyPosition" screentip="复制位置" />
+            <menu id="sci_menu_copyPosition">
+              <button id="sci_copyPosTopLeft" label="左上角" tag="copyPosTopLeft" onAction="SciAction" />
+              <button id="sci_copyPosTopCenter" label="上居中" tag="copyPosTopCenter" onAction="SciAction" />
+              <button id="sci_copyPosTopRight" label="右上角" tag="copyPosTopRight" onAction="SciAction" />
+              <button id="sci_copyPosMiddleLeft" label="左居中" tag="copyPosMiddleLeft" onAction="SciAction" />
+              <button id="sci_copyPosCenter" label="中心" tag="copyPosCenter" onAction="SciAction" />
+              <button id="sci_copyPosMiddleRight" label="右居中" tag="copyPosMiddleRight" onAction="SciAction" />
+              <button id="sci_copyPosBottomLeft" label="左下角" tag="copyPosBottomLeft" onAction="SciAction" />
+              <button id="sci_copyPosBottomCenter" label="下居中" tag="copyPosBottomCenter" onAction="SciAction" />
+              <button id="sci_copyPosBottomRight" label="右下角" tag="copyPosBottomRight" onAction="SciAction" />
+            </menu>
+          </splitButton>
+          <button id="sci_pastePosition" label="粘贴位置" tag="pastePosition" screentip="粘贴位置" image="sciIcon_pastePosition" onAction="SciAction" />
+          <splitButton id="sci_swapPosition">
+            <button id="sci_main_swapPosition" label="交换位置" tag="swapPosition" onAction="SciAction" image="sciIcon_swapPosition" screentip="交换位置" />
+            <menu id="sci_menu_swapPosition">
+              <button id="sci_swapPosTopLeft" label="左上角" tag="swapPosTopLeft" onAction="SciAction" />
+              <button id="sci_swapPosTopCenter" label="上居中" tag="swapPosTopCenter" onAction="SciAction" />
+              <button id="sci_swapPosTopRight" label="右上角" tag="swapPosTopRight" onAction="SciAction" />
+              <button id="sci_swapPosMiddleLeft" label="左居中" tag="swapPosMiddleLeft" onAction="SciAction" />
+              <button id="sci_swapPosCenter" label="中心" tag="swapPosCenter" onAction="SciAction" />
+              <button id="sci_swapPosMiddleRight" label="右居中" tag="swapPosMiddleRight" onAction="SciAction" />
+              <button id="sci_swapPosBottomLeft" label="左下角" tag="swapPosBottomLeft" onAction="SciAction" />
+              <button id="sci_swapPosBottomCenter" label="下居中" tag="swapPosBottomCenter" onAction="SciAction" />
+              <button id="sci_swapPosBottomRight" label="右下角" tag="swapPosBottomRight" onAction="SciAction" />
+            </menu>
+          </splitButton>
+          <separator id="sci_separator5" />
+          <splitButton id="sci_copyRelativePosition">
+            <button id="sci_main_copyRelativePosition" label="复制相对位置" tag="copyRelativePosition" onAction="SciAction" image="sciIcon_copyRelativePosition" screentip="复制相对位置" />
+            <menu id="sci_menu_copyRelativePosition">
+              <button id="sci_copyRelativePosTopLeft" label="左上角" tag="copyRelativePosTopLeft" onAction="SciAction" />
+              <button id="sci_copyRelativePosTopCenter" label="上居中" tag="copyRelativePosTopCenter" onAction="SciAction" />
+              <button id="sci_copyRelativePosTopRight" label="右上角" tag="copyRelativePosTopRight" onAction="SciAction" />
+              <button id="sci_copyRelativePosMiddleLeft" label="左居中" tag="copyRelativePosMiddleLeft" onAction="SciAction" />
+              <button id="sci_copyRelativePosCenter" label="中心" tag="copyRelativePosCenter" onAction="SciAction" />
+              <button id="sci_copyRelativePosMiddleRight" label="右居中" tag="copyRelativePosMiddleRight" onAction="SciAction" />
+              <button id="sci_copyRelativePosBottomLeft" label="左下角" tag="copyRelativePosBottomLeft" onAction="SciAction" />
+              <button id="sci_copyRelativePosBottomCenter" label="下居中" tag="copyRelativePosBottomCenter" onAction="SciAction" />
+              <button id="sci_copyRelativePosBottomRight" label="右下角" tag="copyRelativePosBottomRight" onAction="SciAction" />
+            </menu>
+          </splitButton>
+          <button id="sci_pasteRelativePosition" label="粘贴相对位置" tag="pasteRelativePosition" screentip="粘贴相对位置" image="sciIcon_pasteRelativePosition" onAction="SciAction" />
+          <dropDown id="sci_relativePositionOrderDropDown" label="顺序" tag="relativePositionOrderDropDown" screentip="复制相对位置的标注顺序" getSelectedItemIndex="SciGetIndex" onAction="SciChoose">
+            <item id="sci_ribbonDropDownItemImpl61" label="水平位置（左→右）" />
+            <item id="sci_ribbonDropDownItemImpl62" label="垂直位置（上→下）" />
+            <item id="sci_ribbonDropDownItemImpl63" label="选中顺序" />
+          </dropDown>
+          <separator id="sci_separatorRelativePosition" />
+          <button id="sci_copyImgWidth" label="复制宽度" tag="copyImgWidth" screentip="复制宽度" image="sciIcon_copyImgWidth" onAction="SciAction" />
+          <button id="sci_pasteImgWidth" label="粘贴宽度" tag="pasteImgWidth" screentip="粘贴宽度" image="sciIcon_pasteImgWidth" onAction="SciAction" />
+          <separator id="sci_separator3" />
+          <button id="sci_copyImgHeight" label="复制高度" tag="copyImgHeight" screentip="复制高度" image="sciIcon_copyImgHeight" onAction="SciAction" />
+          <button id="sci_pasteImgHeight" label="粘贴高度" tag="pasteImgHeight" screentip="粘贴高度" image="sciIcon_pasteImgHeight" onAction="SciAction" />
+          <separator id="sci_separator4" />
+          <button id="sci_copyCrop" label="复制图片裁剪" tag="copyCrop" screentip="复制图片裁剪" image="sciIcon_copyCrop" onAction="SciAction" />
+          <button id="sci_pasteCrop" label="粘贴图片裁剪" tag="pasteCrop" screentip="粘贴图片裁剪" image="sciIcon_pasteCrop" onAction="SciAction" />
+        </group>
+        <group id="sci_codeGroup" label="Markdown">
+          <button id="sci_insertMarkdown" label="插入MD" tag="insertMarkdown" size="large" image="sciIcon_insertMarkdown" onAction="SciAction" />
+          <button id="sci_textboxToRichText" label="文本转富文本" tag="textboxToRichText" size="large" imageMso="FontProperties" onAction="SciAction" />
+          <button id="sci_insertEquationButton" label="插入LaTeX文字" tag="insertEquationButton" image="sciIcon_insertEquationButton" onAction="SciAction" />
+          <button id="sci_insertLatexSvg" label="插入LaTeX SVG" tag="insertLatexSvg" image="sciIcon_insertLatexSvg" onAction="SciAction" />
+          <button id="sci_insertCodeBlockButton" label="插入代码块" tag="insertCodeBlockButton" image="sciIcon_insertCodeBlockButton" onAction="SciAction" />
+          <checkBox id="sci_toggleBackgroundCheckBox" label="黑色背景" tag="toggleBackgroundCheckBox" screentip="代码设置为黑色背景" getPressed="SciPressed" onAction="SciToggle" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

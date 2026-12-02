@@ -1,0 +1,7 @@
+/.tmp/
+/dist/
+/vendor/pandoc
+/验收/
+__pycache__/
+*.py[cod]
+.DS_Store
